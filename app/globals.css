@@ -18,3 +18,25 @@ html[data-theme="light"]{color-scheme:light;--bg:#f8fafc;--bg-secondary:#eef3f9;
 @media(max-width:570px){.container{width:calc(100% - 36px)}.site-header{height:72px}.mobile-nav{top:72px}.wordmark-label,.wordmark-divider{display:none}.header-connect{display:none}.hero{padding-top:50px}.availability{font-size:8px;letter-spacing:.65px;margin-bottom:35px}.hero-overline{font-size:9px;letter-spacing:1px}.hero h1{font-size:clamp(51px,12vw,69px);letter-spacing:-.073em}.hero-lede{font-size:15px;line-height:1.8}.space-art{right:-95px;top:70px;opacity:.25}.hero-bottom{justify-content:space-between;gap:15px}.scroll-cue{font-size:8px}.statement-inner{justify-content:center;gap:9px;flex-wrap:wrap;padding:15px 0}.statement-cross{font-size:12px}.section-title{font-size:clamp(39px,10vw,54px)}.about-copy .lead-copy{font-size:17px}.about-meta{gap:13px}.about-meta strong{font-size:11px}.project-grid{grid-template-columns:1fr}.project-art{height:210px}.project-summary{min-height:0}.filters{gap:7px}.filter{padding:9px 11px;font-size:11px}.skill-grid{grid-template-columns:1fr}.skill-card{min-height:0}.skill-card h3{margin:22px 0 18px}.timeline-content h3{font-size:23px}.philosophy-section blockquote{font-size:34px}.contact-top{align-items:flex-start;flex-direction:column}.contact-section h2{font-size:clamp(41px,10vw,58px)}.contact-section p{font-size:15px}.footer-links{width:100%}.modal-card{padding:27px 23px}.modal-card h2{font-size:38px}.resume-sheet{padding:27px 20px}.resume-sheet header{flex-direction:column}.resume-toolbar{gap:8px}.resume-toolbar a,.resume-toolbar button{font-size:10px;padding:10px}.resume-entry>div{align-items:flex-start;flex-direction:column;gap:3px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 @media print{.resume-page{padding:0;background:white}.resume-toolbar{display:none}.resume-sheet{box-shadow:none;max-width:none;padding:0}.resume-sheet section{break-inside:avoid}.resume-page a{color:#1b3450}@page{size:A4;margin:14mm}}
+
+/* Community collaboration portfolio */
+.community-section{background:var(--bg);border-bottom:1px solid var(--line)}
+.community-side{font-size:10px;letter-spacing:1.3px;line-height:1.8;text-align:right;color:var(--subtle);flex-shrink:0}
+.community-statement{margin:36px 0;display:flex;align-items:flex-start;gap:22px;padding:23px 27px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.community-glyph{color:var(--accent-2);font-size:28px;line-height:1.2}
+.community-statement p{font-size:14px;line-height:1.85;color:var(--muted);margin:0;max-width:830px}
+.community-statement strong{color:var(--text);font-weight:600}
+.community-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.community-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:25px;display:flex;flex-direction:column;min-width:0}
+.community-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.community-card-top{display:flex;justify-content:space-between;align-items:center;color:var(--subtle);font-size:10px;letter-spacing:1.5px;margin-bottom:30px}
+.community-spark{color:var(--accent-2);font-size:21px}
+.community-kind{color:var(--accent);font-size:11px;margin-bottom:8px}
+.community-card h3{font-size:24px;letter-spacing:-.6px;line-height:1.2;margin:0 0 16px}
+.community-card>p{color:var(--muted);line-height:1.75;font-size:13px;margin:0 0 23px;flex:1}
+.community-focus{display:flex;flex-wrap:wrap;gap:6px}
+.community-focus span{padding:7px 9px;border-radius:5px;font-size:10px;color:var(--muted);background:var(--surface-2)}
+.community-phase{font-size:10px;color:var(--subtle);margin-top:20px;border-top:1px solid var(--line);padding-top:15px}
+.community-privacy{color:var(--subtle);font-size:11px;line-height:1.8;margin-top:24px}
+@media(max-width:980px){.community-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.community-side{display:none}}
+@media(max-width:600px){.community-grid{grid-template-columns:1fr}.community-card{padding:23px}.community-statement{padding:20px;gap:13px}.community-card-top{margin-bottom:20px}}

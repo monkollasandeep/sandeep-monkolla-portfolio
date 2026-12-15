@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowDownRight, ArrowRight, ArrowUpRight, BriefcaseBusiness, Check, Code2, Compass, ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sparkles, Sun, X } from "lucide-react";
-import { experience, personal, projects, skillGroups, type Project } from "@/lib/content";
+import { communityProjects, experience, personal, projects, skillGroups, type Project } from "@/lib/content";
 
 function SpaceArt() {
   return (
@@ -20,6 +20,7 @@ function SpaceArt() {
 const nav = [
   {text:"About",href:"#about"},
   {text:"Work",href:"#work"},
+  {text:"Community",href:"#community"},
   {text:"Experience",href:"#experience"},
   {text:"Expertise",href:"#expertise"},
   {text:"Contact",href:"#contact"}
@@ -92,15 +93,31 @@ export default function Home() {
         <p className="confidentiality"><Sparkles size={15}/> Professional case studies describe my contributions at a high level and intentionally exclude confidential implementation details.</p>
       </div></section>
 
-      <section id="experience" className="section container experience-section"><span className="eyebrow"><span className="eyebrow-line"/> 03 / THE JOURNEY</span><div className="section-top"><h2 className="section-title">Where I&apos;ve <span className="muted-title">been.</span></h2><span className="experience-side">BUILDING, SHIPPING & LEARNING<br/>ONE CHALLENGE AT A TIME</span></div>
+
+      <section id="community" className="section community-section"><div className="container">
+        <div className="section-top"><div><span className="eyebrow"><span className="eyebrow-line"/> 03 / COMMUNITY & COLLABORATION</span>
+        <h2 className="section-title">Ideas worth <span className="gradient-word">sharing.</span></h2>
+        <p className="section-subtitle">Outside formal roles, I help turn other people&apos;s projects into workable product concepts, user journeys and software experiences.</p></div>
+        <span className="community-side">CREATIVE THINKING<br/>REAL-WORLD PROBLEMS<br/>COLLABORATIVE BUILDING</span></div>
+        <div className="community-statement"><span className="community-glyph">✳</span><p>These collaborations began with ideas I originated and developed with others. My contributions include ideation, product and UX design, architecture discussions and hands-on development support. They are <strong>not presented as solo-built or independently launched products.</strong></p></div>
+        <div className="community-grid">{communityProjects.map((project,i)=><article className="community-card" key={project.title}>
+          <div className="community-card-top"><span>{String(i+1).padStart(2,"0")} / COMMUNITY</span><span className="community-spark">✦</span></div>
+          <span className="community-kind">{project.kind}</span><h3>{project.title}</h3><p>{project.summary}</p>
+          <div className="community-focus">{project.focus.map(f=><span key={f}>{f}</span>)}</div>
+          <span className="community-phase">{project.phase}</span>
+        </article>)}</div>
+        <p className="community-privacy">Project descriptions are based on collaboration notes and design materials. Source documents, private credentials and client information are intentionally not published.</p>
+      </div></section>
+
+      <section id="experience" className="section container experience-section"><span className="eyebrow"><span className="eyebrow-line"/> 04 / THE JOURNEY</span><div className="section-top"><h2 className="section-title">Where I&apos;ve <span className="muted-title">been.</span></h2><span className="experience-side">BUILDING, SHIPPING & LEARNING<br/>ONE CHALLENGE AT A TIME</span></div>
         <div className="timeline">{experience.map((job,i)=><article className="timeline-row" key={job.company}><div className="timeline-number">0{i+1}</div><div className="timeline-date">{job.period}</div><div className="timeline-content"><h3>{job.role}</h3><div className="timeline-company"><BriefcaseBusiness size={15}/>{job.company}</div><p>{job.description}</p><div className="timeline-pills">{job.points.map(point=><span key={point}>{point}</span>)}</div></div><ArrowUpRight className="timeline-arrow" size={22}/></article>)}</div>
       </section>
 
-      <section id="expertise" className="section expertise-section"><div className="container"><span className="eyebrow"><span className="eyebrow-line"/> 04 / HOW I BUILD</span><div className="section-top"><h2 className="section-title">My working <span className="gradient-word">toolkit.</span></h2><p className="section-subtitle expertise-intro">The technologies I use to connect ideas, systems and people.</p></div><div className="skill-grid">{skillGroups.map((group,i)=><div className="skill-card" key={group.title}><div className="skill-card-top"><span>0{i+1} /</span>{i===0?<Code2 size={23}/>:i===1?<Compass size={23}/>:i===2?<BriefcaseBusiness size={23}/>:<Sparkles size={23}/>}</div><h3>{group.title}</h3><div className="skill-list">{group.items.map(item=><span key={item}>{item}</span>)}</div></div>)}</div></div></section>
+      <section id="expertise" className="section expertise-section"><div className="container"><span className="eyebrow"><span className="eyebrow-line"/> 05 / HOW I BUILD</span><div className="section-top"><h2 className="section-title">My working <span className="gradient-word">toolkit.</span></h2><p className="section-subtitle expertise-intro">The technologies I use to connect ideas, systems and people.</p></div><div className="skill-grid">{skillGroups.map((group,i)=><div className="skill-card" key={group.title}><div className="skill-card-top"><span>0{i+1} /</span>{i===0?<Code2 size={23}/>:i===1?<Compass size={23}/>:i===2?<BriefcaseBusiness size={23}/>:<Sparkles size={23}/>}</div><h3>{group.title}</h3><div className="skill-list">{group.items.map(item=><span key={item}>{item}</span>)}</div></div>)}</div></div></section>
 
-      <section className="section philosophy-section"><div className="container philosophy-inner"><span className="eyebrow"><span className="eyebrow-line"/> 05 / A LITTLE MORE PERSONAL</span><div className="quote-mark">“</div><blockquote>I&apos;m most energized by the problems that don&apos;t come with an instruction manual.</blockquote><div className="philosophy-footer"><div className="philosophy-icon"><Compass size={30} strokeWidth={1}/></div><p>Curiosity is the starting point. Craft, collaboration and continuous learning make the difference.</p></div></div></section>
+      <section className="section philosophy-section"><div className="container philosophy-inner"><span className="eyebrow"><span className="eyebrow-line"/> 06 / A LITTLE MORE PERSONAL</span><div className="quote-mark">“</div><blockquote>I&apos;m most energized by the problems that don&apos;t come with an instruction manual.</blockquote><div className="philosophy-footer"><div className="philosophy-icon"><Compass size={30} strokeWidth={1}/></div><p>Curiosity is the starting point. Craft, collaboration and continuous learning make the difference.</p></div></div></section>
 
-      <section id="contact" className="contact-section"><div className="container"><div className="contact-top"><span className="eyebrow"><span className="eyebrow-line"/> 06 / SAY HELLO</span><span className="contact-availability"><span className="availability-pulse"/> AVAILABLE FOR CONVERSATIONS</span></div><h2>Let&apos;s build<br/><span className="gradient-word">something meaningful.</span></h2><p>Have an interesting challenge, an opportunity or an idea worth exploring? I&apos;d love to hear about it.</p><div className="contact-actions"><a className="button button-primary" href={"mailto:"+personal.email+"?subject=Let's%20connect"}>Start a conversation <ArrowUpRight size={18}/></a><button className="button button-outline" onClick={copyEmail}>{copied?<Check size={18}/>:<Mail size={18}/>} {copied?"Email copied":"Copy email"}</button></div><div className="contact-email">{personal.email}</div></div></section>
+      <section id="contact" className="contact-section"><div className="container"><div className="contact-top"><span className="eyebrow"><span className="eyebrow-line"/> 07 / SAY HELLO</span><span className="contact-availability"><span className="availability-pulse"/> AVAILABLE FOR CONVERSATIONS</span></div><h2>Let&apos;s build<br/><span className="gradient-word">something meaningful.</span></h2><p>Have an interesting challenge, an opportunity or an idea worth exploring? I&apos;d love to hear about it.</p><div className="contact-actions"><a className="button button-primary" href={"mailto:"+personal.email+"?subject=Let's%20connect"}>Start a conversation <ArrowUpRight size={18}/></a><button className="button button-outline" onClick={copyEmail}>{copied?<Check size={18}/>:<Mail size={18}/>} {copied?"Email copied":"Copy email"}</button></div><div className="contact-email">{personal.email}</div></div></section>
 
       <footer className="site-footer"><div className="container footer-inner"><a href="#top" className="footer-brand">S<span>.</span>M</a><span>MADE WITH CURIOSITY · © {new Date().getFullYear()} SANDEEP MONKOLLA</span><div className="footer-links"><a href={personal.github} target="_blank" rel="noopener noreferrer">GitHub <ExternalLink size={12}/></a><a href={personal.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <ExternalLink size={12}/></a><a href="#top">Back to top ↑</a></div></div></footer>
 

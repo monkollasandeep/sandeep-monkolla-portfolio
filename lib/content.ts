@@ -102,3 +102,29 @@ export const skillGroups = [
   {title:"Cloud & tooling",items:["AWS","CDK","S3","CloudFront","CI/CD","Git"]},
   {title:"AI & exploration",items:["LLM interfaces","Python","Workflow automation","OCR","Prompt engineering"]}
 ];
+
+/**
+ * Community and collaborative work: summaries are based on project planning/design
+ * materials. These descriptions intentionally don't assert sole implementation
+ * or public launch; review before publishing specific clients or artifacts.
+ */
+export type CommunityProject = {
+  title: string;
+  kind: string;
+  summary: string;
+  focus: string[];
+  phase: "Concept & implementation support" | "Product ideation & design";
+};
+export const communityProjects: CommunityProject[] = [
+  {title:"HoldMyPlace",kind:"Event experience platform",summary:"A platform concept connecting organizers, attendees and vendors across event discovery, bookings and service requests.",focus:["Product concept","UX flows","Frontend & backend guidance"],phase:"Concept & implementation support"},
+  {title:"Blood Guard",kind:"Blood donation coordination",summary:"A community-focused system for donors, camps, blood centers and organizations, with role-specific administration workflows.",focus:["Solution ideation","System design","UI & API guidance"],phase:"Concept & implementation support"},
+  {title:"DigiSmart Market",kind:"Agricultural marketplace",summary:"A produce-market workflow connecting market administrators, vendors and agricultural supply stakeholders.",focus:["Platform ideation","Workflow design","Full-stack guidance"],phase:"Concept & implementation support"},
+  {title:"ShareThingsToEarn",kind:"Peer-to-peer sharing",summary:"A reuse-focused sharing and rental experience with item listings, requests, approvals and account management.",focus:["Product ideation","User journeys","Architecture support"],phase:"Concept & implementation support"},
+  {title:"EndShelf",kind:"Marketplace for everyday goods",summary:"Vendor and customer journeys for product discovery, orders, fulfillment coordination and dispute management.",focus:["Product concept","UX and architecture","Implementation support"],phase:"Concept & implementation support"},
+  {title:"OneApplication",kind:"Job application workspace",summary:"A consolidated space for tracking applications, exploring opportunities and coordinating consultant-assisted job searches.",focus:["Product direction","Experience design","System guidance"],phase:"Concept & implementation support"},
+  {title:"My Finance Buddy",kind:"Personal finance management",summary:"A personal-finance application concept covering income, expenses, savings and investment tracking.",focus:["Idea development","Data workflows","Product design"],phase:"Concept & implementation support"},
+  {title:"Farm Notes",kind:"Farm activity management",summary:"An organized way to track crops, livestock, farm tasks and related records across day-to-day operations.",focus:["Idea development","UX workflows","Build guidance"],phase:"Concept & implementation support"},
+  {title:"Service Long Life",kind:"Maintenance records and reminders",summary:"A service-history tracker for vehicles, electronics, buildings and other maintained assets.",focus:["Product concept","User journeys","Technical design"],phase:"Concept & implementation support"},
+  {title:"Study Abroad Consultancy",kind:"Education advisory platform",summary:"An advisory portal exploring student applications, document collection, course requests and service coordination.",focus:["Experience design","Process mapping","Integration guidance"],phase:"Concept & implementation support"},
+  {title:"Mavericks Photography Sydney",kind:"Small-business digital presence",summary:"A proposed website and online portfolio for a photography business, combining service discovery, enquiry flows and SEO planning.",focus:["Discovery & proposal","Website concept","UX direction"],phase:"Product ideation & design"}
+];
