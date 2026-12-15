@@ -70,7 +70,7 @@ export default function Home() {
         <div className="hero-content">
           <div className="availability"><span className="availability-pulse"/><span>OPEN TO INTERESTING IDEAS & COLLABORATIONS</span></div>
           <div className="hero-overline">HELLO, I&apos;M SANDEEP MONKOLLA <span className="dash"/></div>
-          <h1>Building <span className="text-outline">beyond</span><br/>the <span className="gradient-word">known.</span></h1>
+          <h1><span className="hero-line">Building</span><span className="hero-line text-outline">beyond</span><span className="hero-line">the <span className="gradient-word">known.</span></span></h1>
           <p className="hero-lede">Software engineer with a curiosity for what&apos;s next. I build thoughtful digital products at the intersection of <strong>frontend engineering, AI and cloud.</strong></p>
           <p className="hero-context"><span className="company-asterisk">✳</span> Currently engineering financial technology experiences at <strong>Amazon</strong>.</p>
           <div className="hero-buttons"><a className="button button-primary" href="#work">Explore my work <ArrowUpRight size={18}/></a><Link className="button button-outline" href="/resume">View resume <ArrowRight size={18}/></Link></div>

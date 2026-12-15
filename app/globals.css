@@ -40,3 +40,26 @@ html[data-theme="light"]{color-scheme:light;--bg:#f8fafc;--bg-secondary:#eef3f9;
 .community-privacy{color:var(--subtle);font-size:11px;line-height:1.8;margin-top:24px}
 @media(max-width:980px){.community-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.community-side{display:none}}
 @media(max-width:600px){.community-grid{grid-template-columns:1fr}.community-card{padding:23px}.community-statement{padding:20px;gap:13px}.community-card-top{margin-bottom:20px}}
+
+/* Header and hero layout hardening: no collision at laptop/tablet widths. */
+.header-inner{min-width:0}
+.desktop-nav{flex-wrap:nowrap;white-space:nowrap;flex-shrink:0}
+.header-actions{flex-shrink:0}
+.hero{min-width:0}
+.hero-content{min-width:0}
+.hero h1{font-size:clamp(56px,6.2vw,87px);line-height:1.04;white-space:normal;max-width:100%;overflow-wrap:normal}
+.hero-line{display:block;white-space:nowrap}
+.space-art{min-width:0}
+@media(max-width:1120px){
+ .desktop-nav{display:none}
+ .mobile-menu-toggle{display:grid}
+ .mobile-nav{display:flex;position:absolute;top:84px;left:0;right:0;background:var(--bg);padding:15px 24px 25px;flex-direction:column;border-bottom:1px solid var(--line);box-shadow:0 20px 30px #00000035}
+ .mobile-nav a{display:flex;justify-content:space-between;padding:15px 7px;border-bottom:1px solid var(--line);font-size:14px}
+}
+@media(max-width:850px){.hero h1{font-size:clamp(54px,9vw,78px)}}
+@media(max-width:570px){
+ .mobile-nav{top:72px}
+ .hero h1{font-size:clamp(44px,10.8vw,61px)}
+ .hero-line{letter-spacing:-.07em}
+}
+@media(max-width:360px){.hero h1{font-size:42px}}
