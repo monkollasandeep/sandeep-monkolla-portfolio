@@ -90,3 +90,20 @@ html{scroll-padding-top:96px}
   .resume-sheet header{padding-bottom:17px}
   .resume-sheet a{text-decoration:none}
 }
+
+/* MSHR TECHBSOL venture section */
+.mshr-section{background:var(--bg-secondary);border-bottom:1px solid var(--line)}
+.mshr-layout{display:grid;grid-template-columns:.95fr 1.05fr;gap:10%;margin-top:26px}
+.mshr-heading .section-title{font-size:clamp(48px,5.2vw,73px);margin-top:13px;overflow-wrap:anywhere}
+.mshr-kicker{color:var(--subtle);font-size:10px;letter-spacing:1.6px;font-weight:700}
+.mshr-tagline{font-size:17px;color:var(--text);margin:14px 0 27px}
+.mshr-profile,.mshr-work-link{display:inline-flex;gap:10px;align-items:center;font-size:12px;font-weight:700;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:9px}
+.mshr-profile:hover,.mshr-work-link:hover{color:var(--text)}
+.mshr-body>p{font-size:14px;line-height:1.9;color:var(--muted);margin:0 0 17px}
+.mshr-body>.mshr-lead{color:var(--text);font-weight:550;font-size:19px;line-height:1.7}
+.mshr-focus{margin:30px 0 25px;display:grid;gap:12px}
+.mshr-focus>div{display:grid;grid-template-columns:35px 1fr;column-gap:13px;align-items:baseline;padding-top:13px;border-top:1px solid var(--line)}
+.mshr-focus span{color:var(--accent);font-size:11px}
+.mshr-focus strong{color:var(--text);font-size:14px}
+.mshr-focus small{grid-column:2;color:var(--subtle);font-size:12px;line-height:1.7;margin-top:4px}
+@media(max-width:850px){.mshr-layout{grid-template-columns:1fr;gap:30px}.mshr-heading .section-title{font-size:clamp(45px,8vw,66px)}}
