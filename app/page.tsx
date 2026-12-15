@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ArrowDownRight, ArrowRight, ArrowUpRight, BriefcaseBusiness, Check, ChevronDown, Code2, Compass, Download, ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sparkles, Sun, X } from "lucide-react";
+import { ArrowDownRight, ArrowRight, ArrowUpRight, BriefcaseBusiness, Check, Code2, Compass, ExternalLink, Github, Linkedin, Mail, Menu, Moon, Sparkles, Sun, X } from "lucide-react";
 import { experience, personal, projects, skillGroups, type Project } from "@/lib/content";
 
 function SpaceArt() {
@@ -32,10 +32,6 @@ export default function Home() {
   const [copied,setCopied]=useState(false);
   const [filter,setFilter]=useState<"All"|"Enterprise"|"Independent">("All");
 
-  useEffect(()=>{
-    const stored=window.localStorage.getItem("sm-theme");
-    if(stored==="light") setTheme("light");
-  },[]);
   useEffect(()=>{document.documentElement.dataset.theme=theme;window.localStorage.setItem("sm-theme",theme);},[theme]);
   useEffect(()=>{
     document.body.style.overflow=activeProject?"hidden":"";
