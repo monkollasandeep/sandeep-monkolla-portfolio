@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 const title = "Sandeep Monkolla | Software Engineer & Builder";
-const description = "Software engineer building thoughtful products at the intersection of frontend engineering, AI and cloud. Explore selected work, projects and the journey of Sandeep Monkolla.";
+const description = "Sandeep Monkolla is a software engineer working with React, TypeScript, AWS and AI-powered applications. View experience, selected work and community projects.";
 
 export const metadata: Metadata = {
   title,

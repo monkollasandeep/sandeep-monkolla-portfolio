@@ -67,3 +67,26 @@ html[data-theme="light"]{color-scheme:light;--bg:#f8fafc;--bg-secondary:#eef3f9;
 /* Keep the document as the only scroll container so #section links scroll the viewport. */
 html{scroll-padding-top:96px}
 @media(max-width:570px){html{scroll-padding-top:84px}}
+
+/* Resume spacing and typography */
+.resume-sheet{line-height:1.5}
+.resume-sheet .resume-entry-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px}
+.resume-sheet .resume-entry-head h3{line-height:1.25}
+.resume-sheet .resume-entry-head span{white-space:nowrap}
+.resume-sheet .resume-project-category{font-weight:400;color:#64748b}
+.resume-sheet .resume-project-tech{font-size:10px;color:#6d7c90;margin-top:0}
+.resume-sheet .resume-community{display:grid;grid-template-columns:1fr 1fr;gap:2px 18px}
+.resume-sheet .resume-community p{margin:2px 0}
+.resume-sheet section{break-inside:avoid}
+@media(max-width:570px){.resume-sheet .resume-entry-head{flex-direction:column;align-items:flex-start;gap:4px}.resume-sheet .resume-community{grid-template-columns:1fr}}
+@media print{
+  .resume-page{color:#1c293a;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .resume-sheet{font-size:11px}
+  .resume-sheet section{padding-top:15px}
+  .resume-sheet .resume-entry{margin-bottom:13px}
+  .resume-sheet .resume-project{margin:8px 0}
+  .resume-sheet section p,.resume-sheet li{font-size:10.5px;line-height:1.5}
+  .resume-sheet .resume-project-tech{font-size:9px}
+  .resume-sheet header{padding-bottom:17px}
+  .resume-sheet a{text-decoration:none}
+}

@@ -24,7 +24,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     id:"fintalk",number:"01",title:"FinTalk",kind:"AI-powered financial Q&A",category:"Amazon",
-    summary:"An intuitive conversational interface for navigating complex financial questions with AI.",
+    summary:"A conversational frontend for financial questions, including chat history, feedback and document export.",
     description:"Built a React and TypeScript experience that brings service-specific financial intelligence into a cohesive chat interface. The work spans conversation history, contextual prompts, response rendering, feedback and document export.",
     contribution:["Designed and developed frontend conversation workflows and reusable chat components.","Integrated AWS AppSync GraphQL services and service-specific response handling.","Created admin configuration interfaces and PDF/DOCX export experiences."],
     stack:["React","TypeScript","GraphQL","AWS AppSync","AWS CDK"],accent:"violet",mark:"✳"
@@ -38,7 +38,7 @@ export const projects: Project[] = [
   },
   {
     id:"magicops",number:"03",title:"MagicOps.AI",kind:"Video-to-SOP automation",category:"Independent",
-    summary:"Turning process recordings into practical, structured operating procedures.",
+    summary:"Converting process videos into structured SOPs with screenshots and export options.",
     description:"An independent exploration into reducing repetitive process documentation. The prototype converts screen recordings into step-by-step SOPs with captured frames, customizable detail and export options.",
     contribution:["Combined video processing, OCR and language models into an end-to-end prototype.","Added content previews, structured steps, screenshot extraction and PII-redaction workflows.","Recognized among the Top 5 projects in an internal innovation initiative."],
     stack:["Python","Streamlit","FFmpeg","OCR","LLMs"],accent:"teal",mark:"✦"
@@ -49,39 +49,38 @@ export const projects: Project[] = [
     description:"Developed platform UI capabilities for managing service connections and embedding independent applications inside a host experience.",
     contribution:["Built configuration interfaces for service and MCP endpoint connections.","Developed micro-frontend host integrations and reusable controls.","Collaborated on platform integration and deployment readiness."],
     stack:["React","TypeScript","Module Federation","AWS"],accent:"amber",mark:"⌘"
-  }
-  ,
+  },
   {
     id:"obituary-writer",number:"05",title:"Obituary Writer",kind:"Rich-content publishing experience",category:"Earlier Work",
-    summary:"A thoughtful editing experience for creating and publishing meaningful obituary tributes.",
+    summary:"A React-based obituary editor supporting rich text, photo uploads and tribute publishing.",
     description:"Worked on a family-facing obituary writing module, focusing on clear user flows for entering content, adding photographs, and preparing tributes for publication.",
     contribution:["Developed responsive React user interfaces for rich text and photo-based content.","Connected UI flows with backend APIs for content handling and submission.","Worked on validation and usability for multi-step content-authoring experiences."],
     stack:["React","JavaScript","Node.js","REST APIs"],accent:"violet",mark:"✎"
   },
   {
     id:"oneportal",number:"06",title:"OnePortal",kind:"Event and service workflows",category:"Earlier Work",
-    summary:"Web workflows that simplify event management and service coordination.",
+    summary:"A web portal for event management workflows and API-connected services.",
     description:"Contributed to a web-based portal built around event and operational workflows, with responsive frontend experiences and backend integrations.",
     contribution:["Implemented interface components and form-driven workflows.","Integrated Node.js services and third-party APIs.","Collaborated across design, QA and engineering on iterative feature delivery."],
     stack:["React","Node.js","REST APIs"],accent:"blue",mark:"⌗"
   },
   {
     id:"family-portal",number:"07",title:"Family Portal",kind:"Consumer-facing web platform",category:"Earlier Work",
-    summary:"Accessible, responsive tools for family-oriented content and event experiences.",
+    summary:"React interfaces for family-related content and event workflows.",
     description:"Built and maintained parts of a user-facing family platform, including content-oriented modules and workflows connected to supporting services.",
     contribution:["Developed responsive layouts and reusable React components.","Integrated forms, validations and backend-connected functionality.","Supported debugging, refinements and product delivery."],
     stack:["React","JavaScript","Node.js","REST APIs"],accent:"teal",mark:"◇"
   },
   {
     id:"care-platform",number:"08",title:"Care.com Platform Operations",kind:"Production reliability and engineering",category:"Earlier Work",
-    summary:"Keeping large-scale consumer-facing services reliable through engineering and operational ownership.",
+    summary:"Investigating production issues, coordinating fixes and helping keep consumer services running.",
     description:"Supported production application reliability by investigating incidents, tracing API and frontend behavior, and coordinating fixes and releases in a cross-functional environment.",
     contribution:["Investigated production issues with monitoring and diagnostic tools.","Analyzed API, UI and data issues and collaborated on fixes.","Helped coordinate release reviews, triage and follow-up improvements."],
     stack:["React","Node.js","REST APIs","Splunk","Amplitude"],accent:"amber",mark:"◎"
   },
   {
     id:"ishq",number:"09",title:"Ishq Dating App",kind:"Consumer product UI",category:"Earlier Work",
-    summary:"An early-career product experience building mobile-friendly interactions and responsive web interfaces.",
+    summary:"React UI development and API integration for a dating application.",
     description:"Worked on user-interface features for a dating product, developing interactive React experiences and integrating external services.",
     contribution:["Built and refined frontend components and layouts.","Integrated third-party APIs for application features.","Supported issue fixes, testing and iterative delivery."],
     stack:["React","JavaScript","CSS","REST APIs"],accent:"violet",mark:"♡"
