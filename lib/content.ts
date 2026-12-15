@@ -12,7 +12,7 @@ export type Project = {
   number: string;
   title: string;
   kind: string;
-  category: "Enterprise" | "Independent";
+  category: "Amazon" | "Earlier Work" | "Independent";
   summary: string;
   description: string;
   contribution: string[];
@@ -23,14 +23,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id:"fintalk",number:"01",title:"FinTalk",kind:"AI-powered financial Q&A",category:"Enterprise",
+    id:"fintalk",number:"01",title:"FinTalk",kind:"AI-powered financial Q&A",category:"Amazon",
     summary:"An intuitive conversational interface for navigating complex financial questions with AI.",
     description:"Built a React and TypeScript experience that brings service-specific financial intelligence into a cohesive chat interface. The work spans conversation history, contextual prompts, response rendering, feedback and document export.",
     contribution:["Designed and developed frontend conversation workflows and reusable chat components.","Integrated AWS AppSync GraphQL services and service-specific response handling.","Created admin configuration interfaces and PDF/DOCX export experiences."],
     stack:["React","TypeScript","GraphQL","AWS AppSync","AWS CDK"],accent:"violet",mark:"✳"
   },
   {
-    id:"aida",number:"02",title:"AIDA",kind:"Financial anomaly intelligence",category:"Enterprise",
+    id:"aida",number:"02",title:"AIDA",kind:"Financial anomaly intelligence",category:"Amazon",
     summary:"A workspace to investigate, review and understand AI- and rule-detected financial anomalies.",
     description:"Owned key frontend experiences for an enterprise anomaly detection platform, connecting review workflows and administrative interfaces to APIs while integrating with a larger micro-frontend ecosystem.",
     contribution:["Built interactive anomaly dashboards and review workflows.","Developed user feedback and administration experiences.","Integrated APIs, authentication and cloud deployment workflows."],
@@ -44,17 +44,56 @@ export const projects: Project[] = [
     stack:["Python","Streamlit","FFmpeg","OCR","LLMs"],accent:"teal",mark:"✦"
   },
   {
-    id:"fpaone",number:"04",title:"FPAOne AI Hub",kind:"Enterprise AI platform interfaces",category:"Enterprise",
+    id:"fpaone",number:"04",title:"FPAOne AI Hub",kind:"Enterprise AI platform interfaces",category:"Amazon",
     summary:"Connected experiences across internal financial AI tools in a unified interface.",
     description:"Developed platform UI capabilities for managing service connections and embedding independent applications inside a host experience.",
     contribution:["Built configuration interfaces for service and MCP endpoint connections.","Developed micro-frontend host integrations and reusable controls.","Collaborated on platform integration and deployment readiness."],
     stack:["React","TypeScript","Module Federation","AWS"],accent:"amber",mark:"⌘"
   }
+  ,
+  {
+    id:"obituary-writer",number:"05",title:"Obituary Writer",kind:"Rich-content publishing experience",category:"Earlier Work",
+    summary:"A thoughtful editing experience for creating and publishing meaningful obituary tributes.",
+    description:"Worked on a family-facing obituary writing module, focusing on clear user flows for entering content, adding photographs, and preparing tributes for publication.",
+    contribution:["Developed responsive React user interfaces for rich text and photo-based content.","Connected UI flows with backend APIs for content handling and submission.","Worked on validation and usability for multi-step content-authoring experiences."],
+    stack:["React","JavaScript","Node.js","REST APIs"],accent:"violet",mark:"✎"
+  },
+  {
+    id:"oneportal",number:"06",title:"OnePortal",kind:"Event and service workflows",category:"Earlier Work",
+    summary:"Web workflows that simplify event management and service coordination.",
+    description:"Contributed to a web-based portal built around event and operational workflows, with responsive frontend experiences and backend integrations.",
+    contribution:["Implemented interface components and form-driven workflows.","Integrated Node.js services and third-party APIs.","Collaborated across design, QA and engineering on iterative feature delivery."],
+    stack:["React","Node.js","REST APIs"],accent:"blue",mark:"⌗"
+  },
+  {
+    id:"family-portal",number:"07",title:"Family Portal",kind:"Consumer-facing web platform",category:"Earlier Work",
+    summary:"Accessible, responsive tools for family-oriented content and event experiences.",
+    description:"Built and maintained parts of a user-facing family platform, including content-oriented modules and workflows connected to supporting services.",
+    contribution:["Developed responsive layouts and reusable React components.","Integrated forms, validations and backend-connected functionality.","Supported debugging, refinements and product delivery."],
+    stack:["React","JavaScript","Node.js","REST APIs"],accent:"teal",mark:"◇"
+  },
+  {
+    id:"care-platform",number:"08",title:"Care.com Platform Operations",kind:"Production reliability and engineering",category:"Earlier Work",
+    summary:"Keeping large-scale consumer-facing services reliable through engineering and operational ownership.",
+    description:"Supported production application reliability by investigating incidents, tracing API and frontend behavior, and coordinating fixes and releases in a cross-functional environment.",
+    contribution:["Investigated production issues with monitoring and diagnostic tools.","Analyzed API, UI and data issues and collaborated on fixes.","Helped coordinate release reviews, triage and follow-up improvements."],
+    stack:["React","Node.js","REST APIs","Splunk","Amplitude"],accent:"amber",mark:"◎"
+  },
+  {
+    id:"ishq",number:"09",title:"Ishq Dating App",kind:"Consumer product UI",category:"Earlier Work",
+    summary:"An early-career product experience building mobile-friendly interactions and responsive web interfaces.",
+    description:"Worked on user-interface features for a dating product, developing interactive React experiences and integrating external services.",
+    contribution:["Built and refined frontend components and layouts.","Integrated third-party APIs for application features.","Supported issue fixes, testing and iterative delivery."],
+    stack:["React","JavaScript","CSS","REST APIs"],accent:"violet",mark:"♡"
+  }
+
 ];
 
 export const experience = [
-  {company:"Amazon · Global Financial Technology",role:"Software Engineer",period:"2026 — Present",description:"Building enterprise financial technology experiences across AI-assisted workflows, anomaly investigation and configurable platforms.",points:["End-to-end frontend engineering","Micro-frontend architecture and API integrations","Cloud-connected applications"]},
-  {company:"Veltris · Care.com",role:"Associate Technical Lead",period:"2024 — 2026",description:"Supported and improved production applications with engineering, operational triage and cross-functional delivery.",points:["Production issue investigation","Release and delivery coordination","React and Node.js application development"]}
+  {company:"Amazon · Global Financial Technology (GFT)",role:"Full Stack Developer",period:"Jul 2026 — Present",description:"Developing enterprise financial technology experiences spanning AI-enabled applications, anomaly investigation, micro-frontends and cloud-connected workflows.",points:["React and TypeScript application ownership","GraphQL and API integrations","AWS deployment and platform integration"]},
+  {company:"Veltris (WestAgile Labs)",role:"Associate Technical Lead — TechOps",period:"Sep 2023 — Jun 2026",description:"Led application support and operational engineering across production platforms, coordinating debugging, incident response, releases and improvements.",points:["Production triage and root-cause analysis","Splunk and Amplitude monitoring","Release coordination and technical mentorship"]},
+  {company:"WestAgile Labs",role:"Software Engineer",period:"Oct 2021 — Aug 2023",description:"Developed React interfaces and integrated Node.js-backed services for portals and user-facing workflows, collaborating through design, testing and deployment.",points:["Responsive frontend development","Node.js and REST API integration","Family Portal and OnePortal features"]},
+  {company:"StackAvenue Technologies",role:"Software Engineer",period:"May 2021 — Sep 2021",description:"Worked on interactive React-based product interfaces and third-party API integrations, contributing to feature delivery and debugging.",points:["React component development","Third-party API integrations","Consumer-facing application UI"]}
 ];
 
 export const skillGroups = [

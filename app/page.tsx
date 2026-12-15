@@ -30,7 +30,7 @@ export default function Home() {
   const [menuOpen,setMenuOpen]=useState(false);
   const [activeProject,setActiveProject]=useState<Project|null>(null);
   const [copied,setCopied]=useState(false);
-  const [filter,setFilter]=useState<"All"|"Enterprise"|"Independent">("All");
+  const [filter,setFilter]=useState<"All"|"Amazon"|"Earlier Work"|"Independent">("All");
 
   useEffect(()=>{document.documentElement.dataset.theme=theme;window.localStorage.setItem("sm-theme",theme);},[theme]);
   useEffect(()=>{
@@ -86,10 +86,10 @@ export default function Home() {
       </section>
 
       <section id="work" className="section work-section"><div className="container">
-        <div className="section-top"><div><span className="eyebrow"><span className="eyebrow-line"/> 02 / SELECTED WORK</span><h2 className="section-title">Ideas into <span className="gradient-word">impact.</span></h2><p className="section-subtitle">A selection of platforms, products and experiments I&apos;ve helped bring to life.</p></div><div className="work-note">A FEW THINGS<br/>I&apos;VE BEEN BUILDING <ArrowDownRight size={23}/></div></div>
-        <div className="filters" aria-label="Project filter">{(["All","Enterprise","Independent"] as const).map(x=><button key={x} aria-pressed={filter===x} className={filter===x?"filter active":"filter"} onClick={()=>setFilter(x)}>{x} <span>{x==="All"?projects.length:projects.filter(p=>p.category===x).length}</span></button>)}</div>
+        <div className="section-top"><div><span className="eyebrow"><span className="eyebrow-line"/> 02 / SELECTED WORK</span><h2 className="section-title">Ideas into <span className="gradient-word">impact.</span></h2><p className="section-subtitle">From early React products to enterprise AI systems and independent experiments — a wider view of what I have built.</p></div><div className="work-note">A FEW THINGS<br/>I&apos;VE BEEN BUILDING <ArrowDownRight size={23}/></div></div>
+        <div className="filters" aria-label="Project filter">{(["All","Amazon","Earlier Work","Independent"] as const).map(x=><button key={x} aria-pressed={filter===x} className={filter===x?"filter active":"filter"} onClick={()=>setFilter(x)}>{x} <span>{x==="All"?projects.length:projects.filter(p=>p.category===x).length}</span></button>)}</div>
         <div className="project-grid">{visibleProjects.map(project=><button className={"project-card accent-"+project.accent} key={project.id} onClick={()=>setActiveProject(project)} aria-label={"Read case study: "+project.title}><div className="project-art"><div className="project-grid-art"/><div className="project-symbol">{project.mark}</div><span className="project-art-serial">SELECTED / {project.number}</span><span className="project-art-arrow"><ArrowUpRight size={21}/></span></div><div className="project-body"><div className="project-kicker"><span>{project.category}</span><span>{project.number} / 0{projects.length}</span></div><h3>{project.title}</h3><p className="project-kind">{project.kind}</p><p className="project-summary">{project.summary}</p><div className="tech-tags">{project.stack.slice(0,3).map(tag=><span key={tag}>{tag}</span>)}</div></div></button>)}</div>
-        <p className="confidentiality"><Sparkles size={15}/> Enterprise case studies describe my contributions at a high level and intentionally exclude confidential implementation details.</p>
+        <p className="confidentiality"><Sparkles size={15}/> Professional case studies describe my contributions at a high level and intentionally exclude confidential implementation details.</p>
       </div></section>
 
       <section id="experience" className="section container experience-section"><span className="eyebrow"><span className="eyebrow-line"/> 03 / THE JOURNEY</span><div className="section-top"><h2 className="section-title">Where I&apos;ve <span className="muted-title">been.</span></h2><span className="experience-side">BUILDING, SHIPPING & LEARNING<br/>ONE CHALLENGE AT A TIME</span></div>
