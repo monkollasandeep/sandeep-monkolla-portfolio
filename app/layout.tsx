@@ -7,7 +7,7 @@ const description = "Software engineer building thoughtful products at the inter
 export const metadata: Metadata = {
   title,
   description,
-  metadataBase: new URL("https://sandeepmonkolla.vercel.app"),
+  metadataBase: new URL("https://sandeep-monkolla-portfolio.vercel.app"),
   applicationName: "Sandeep Monkolla — Portfolio",
   keywords: ["Sandeep Monkolla", "Software Engineer", "React", "TypeScript", "Next.js", "AWS", "AI", "Frontend Engineer", "Bengaluru"],
   authors: [{name: "Sandeep Monkolla"}],
